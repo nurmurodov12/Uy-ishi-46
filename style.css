@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@import url(https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;600;800;900&display=swap);
+
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: skyblue;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.text-section {
+    width: 30%;
+    height: 450px;
+    /* background-color: red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.text-section h2 {
+    color: rgb(255, 187, 0);
+    text-transform: uppercase;
+    font-size: 50px;
+}
+
+.text-section h1 {
+    color: white;
+    text-transform: uppercase;
+    font-size: 80px;
+    line-height: 75px;
+    text-align: center;
+}
+
+.text-section span {
+    color: black;
+    font-size: 35px;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-weight: 900;
+    background-color: rgb(255, 204, 0);
+    padding: 5px;
+}
+
+.text-section i {
+    font-size: 80px;
+}
+
+.add-section {
+    width: 35%;
+    height: 450px;
+    background-color: white;
+    border-radius: 13px;
+    padding: 10px;
+}
+
+.add-section h2 {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    /* background-color: red; */
+}
+
+form {
+    padding-left: 20px;
+    display: flex;
+    justify-content: center;
+    /* padding: 50px; */
+}
+
+form input {
+    height: 50px;
+    width: 400px;
+    border-radius: 25px;
+    outline: none;
+    padding: 19px;
+    border: 0;
+    background-color: rgb(240, 233, 233);
+}
+
+form button {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: rgb(10, 215, 10);
+    border: 0;
+    font-size: 35px;
+    position: relative;
+    left: -40px;
+    cursor: pointer;
+}
+
+.todo-title p {
+    color: green;
+    font-weight: 600;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.line {
+    text-decoration: line-through;
+}
+.todos{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.todo {
+    height: 50px;
+    width: 400px;
+    background-color: rgb(240, 233, 233);
+    border-radius: 8px;
+    margin-top: 10px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.todo button{
+    background-color: rgba(0, 255, 255, 0);
+    border: none;
+    cursor: pointer;
+}
